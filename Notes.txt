@@ -12,10 +12,20 @@ rituals
 	secret deed - with enough favour or luck, understanding and permission for rituals, crafting recipes
 	summoning - messengers, fighters, spies, bosses
 
+	infusion - can give powers/effects to items & mobs
+	?? extraction - can extract the source element of a creature into an item (for crafting or sacrifice)
+
 phenomena
 	mystical plants
 	mythological animals
 	monsters (mutated creatures, people or hostile creatures)
+		. werewolfs - oni killers
 	occurrences - ruins, openings to the spirit world, arena structure
 	disasters - rampaging spirit, berserk sea (battlefield remnants), mind plague 
 items
+	salt - can be used like redstone to keep spirits out (can be put on food to buff saturation?)
+
+outfits
+	brimmed caps
+	harry potter robes
+	
