@@ -4,6 +4,7 @@ existences
 	mediums for divinations - mirror divination
 	interventions - spontaneous and asked for (the fool saving non-Tarot members and recruiting them vs helping derrick with amon)
 	revelations - instructions from your god, piece of helpful info (structure location or smth)
+	sanctuary - have unique dimensions you can hide in (or banish others to)
 
 rituals
 	divination
@@ -13,17 +14,24 @@ rituals
 	summoning - messengers, fighters, spies, bosses
 
 	infusion - can give powers/effects to items & mobs
-	?? extraction - can extract the source element of a creature into an item (for crafting or sacrifice)
+	???
+	extraction - can extract the source element of a creature into an item (for crafting or sacrifice)
+	transmutation - can turn items into similar ones (eg dirt to stone or andesite or the smelted version like sand into glass) 
+		. USED ON MOBS LEADS TO A NINA SITUATION - test subjects?
 
 phenomena
 	mystical plants
+		. used in potions, make a modular potions system like witchery?
 	mythological animals
 	monsters (mutated creatures, people or hostile creatures)
 		. werewolfs - oni killers
+		. haunted suits of armour
 	occurrences - ruins, openings to the spirit world, arena structure
 	disasters - rampaging spirit, berserk sea (battlefield remnants), mind plague 
 items
 	salt - can be used like redstone to keep spirits out (can be put on food to buff saturation?)
+	broom sticks
+	mirror - can divine locations and nearby entities of x type, ...
 
 outfits
 	brimmed caps
